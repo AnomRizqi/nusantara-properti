@@ -6,6 +6,12 @@ Website ini dirancang khusus untuk pasar Indonesia, menampilkan katalog unit pro
 
 ---
 
+🔗 **Live Demo URL:** [https://nusantara-properti.vercel.app/](https://nusantara-properti.vercel.app/)
+
+[![Deploy with Vercel](https://vercel.com/button)](https://nusantara-properti.vercel.app/)
+
+---
+
 ## ✨ Fitur Utama
 
 * **Fullscreen Hero Section**: Tampilan pembuka yang mewah dengan foto perumahan modern tropis beresolusi tinggi, indicator scroll interaktif, dan tombol aksi (*Call to Action*).
